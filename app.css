@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+body{
+    background-color: antiquewhite;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+     font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: black;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+    color: white;
+    height: 3rem;
+    align-items: center;
+}
+
+nav ul li{
+    padding: 0 1rem;
+}
+
+.brand img{
+    width: 3rem;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.5rem;
+}
+
+.container{
+    min-height: 70vh;
+    background-color: black;
+    color: white;
+    width: 70%;
+    margin: 23px auto;
+    border-radius: 10px;
+    padding: 20px;
+    background-image: url('bg.jpg');
+    background-image: cover;
+    display: flex;
+    background-position: center;
+}
+
+
+.bottom{
+    position:sticky;
+    bottom:0;
+    background-color: black;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+}
+
+.icons{
+    margin: 14px;
+    cursor: pointer;
+}
+
+#myProgressBar{
+   width: 100vh;
+}
+
+.songItemContainer{
+    margin-top: 30px;
+}
+
+.songItem{
+    display: flex;
+    background-color: white;
+    color: black;
+    height: 50px;
+    width: 100%;
+    margin: 12px 0;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.songItem img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    margin: 0 14px;
+}
+
+.timeStamp{
+    margin-right: 14px;
+}
+
+.timeStamp i{
+    cursor: pointer;
+}
+
+.songInfo{
+    position: absolute;
+    left: 14vw;
+}
+.songInfo img{
+    width: 30px;
+    opacity:0;
+    transition: opacity 0.8s ease-in;
+}
